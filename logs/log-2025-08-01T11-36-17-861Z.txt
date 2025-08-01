@@ -1,0 +1,4 @@
+[2025-08-01T11:36:22.657Z] [ACTION] Logged as problem_user
+[2025-08-01T11:36:22.696Z] [ASSERT] Dashboard page loaded successfully
+[2025-08-01T11:36:26.302Z] [ACTION] Logged as visual_user
+[2025-08-01T11:36:26.307Z] [ASSERT] Dashboard page loaded successfully

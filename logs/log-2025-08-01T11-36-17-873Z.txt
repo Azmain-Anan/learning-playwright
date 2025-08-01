@@ -1,0 +1,2 @@
+[2025-08-01T11:36:23.100Z] [ACTION] Logged as standard_user
+[2025-08-01T11:36:23.125Z] [ASSERT] Dashboard page loaded successfully
